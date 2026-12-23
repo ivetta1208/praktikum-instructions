@@ -78,6 +78,50 @@ return '<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox
 }
 
 let labels=[],ci=-1,li=-1,step='',frame=0,draft=null,prior=''
+function wishPDF(c){
+ const bytes=Uint8Array.from(atob(c.toDataURL('image/jpeg',.97).split(',')[1]),ch=>ch.charCodeAt(0))
+ let chunks=[],pos=0,offsets=[]
+ function put(a){if(typeof a==='string')a=new TextEncoder().encode(a);chunks.push(a);pos+=a.length}
+ function obj(n,s){offsets.push(pos);put(n+' 0 obj\n'+s+'\nendobj\n')}
+ put('%PDF-1.4\n')
+ obj(1,'<< /Type /Catalog /Pages 2 0 R >>')
+ obj(2,'<< /Type /Pages /Count 1 /Kids [3 0 R] >>')
+ obj(3,'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /XObject << /Pic 5 0 R >> >> /Contents 4 0 R >>')
+ const cmd='q 595.28 0 0 841.89 0 0 cm /Pic Do Q\n'
+ obj(4,'<< /Length '+cmd.length+' >>\nstream\n'+cmd+'endstream')
+ offsets.push(pos);put('5 0 obj\n<< /Type /XObject /Subtype /Image /ColorSpace /DeviceRGB /BitsPerComponent 8 /Width '+c.width+' /Height '+c.height+' /Filter /DCTDecode /Length '+bytes.length+' >>\nstream\n');put(bytes);put('\nendstream\nendobj\n')
+ let start=pos;put('xref\n0 6\n0000000000 65535 f \n'+offsets.map(o=>String(o).padStart(10,'0')+' 00000 n \n').join('')+'trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n'+start+'\n%%EOF')
+ return new Blob(chunks,{type:'application/pdf'})
+}
+async function wishFiles(el){
+ let pdf=el('a','Для печати · PDF, А4','wishfile'),png=el('a','Сохранить на телефон · PNG','wishfile')
+ let note=el('small','Готовим рисунок…','keep')
+ try{
+ let im=new Image()
+ im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(diagram(labels,6,ci,li,1,true).replace('width="500" height="500"','width="1800" height="1800"'))
+ await Promise.all([im.decode(),...['L','M','Marck'].map(f=>document.fonts.load('40px '+f))])
+ for(let link of [png,pdf]){
+ let print=link===pdf,c=document.createElement('canvas'),x=c.getContext('2d')
+ c.width=print?2480:1080;c.height=print?3508:1620
+ x.scale(c.width/1080,c.width/1080);x.fillStyle=print?'white':'#faf5ec';x.fillRect(0,0,1080,1650)
+ if(!print)x.translate(0,46)
+ function center(s,y,size,f='M',color='#205957'){x.textAlign='center';x.fillStyle=color;x.font=size+'px '+f;x.fillText(s,540,y,925)}
+ center('БУХГАЛТЕРИЯ ЖЕЛАНИЙ   /   01',76,26)
+ center(labels[ci]||'Круг '+(ci+1),159, 60,'L','#30282a')
+ x.drawImage(im,108,197,864,864)
+ x.fillStyle='#e4f3ef';x.beginPath();x.roundRect(78,1092,924,222,34);x.fill()
+ center('МОЙ ПЕРВЫЙ ШАГ',1144,25)
+ let rows=[],size=40
+ do{rows=[''];x.font=size+'px M';for(let word of step.trim().split(/\s+/)){if(rows.at(-1)&&x.measureText(rows.at(-1)+' '+word).width>850)rows.push('');rows[rows.length-1]+=(rows.at(-1)?' ':'')+word}if(rows.length*size*1.25<=125)break;size-=2}while(size>12)
+ rows.forEach((v,i)=>center(v,1230+size*.33+(i-(rows.length-1)/2)*size*1.25,size,'M','#242424'))
+ center('От мысли к воплощению',1400,56,'Marck','#755421');center('Иветта Газарян · НейроЛиния',1455,30)
+ let blob=print?wishPDF(c):await new Promise(r=>c.toBlob(r,'image/png'))
+ if(!link.isConnected)return
+ link.download='Инвентаризация желаний.'+(print?'pdf':'png');link.href=URL.createObjectURL(blob)
+ }
+ note.textContent='Если рисунок открылся в новой вкладке, нажмите «Поделиться» и сохраните его.'
+ }catch{note.textContent='Не удалось создать файл. Вернитесь на шаг назад и попробуйте ещё раз.'}
+}
 function page(n,el,btn){
 if(n===7){
 el('h2','Что берём на учёт?')
@@ -98,7 +142,7 @@ less.onclick=()=>{if(draft.length>1){draft.pop();refresh()}}
 refresh()
 let go=btn('Рисуем вместе →',8);go.onclick=()=>{let next=draft.map((s,i)=>s.trim()||'');if(JSON.stringify(next)!==JSON.stringify(labels)){ci=li=-1;step=''}labels=next;show(8)}
 return}
-if(n===14){el('h2','Мой первый шаг');el('strong',labels[ci]||'Круг '+(ci+1));el('p','Что вы сделаете для этого желания и когда?');let a=el('textarea','');a.value=step;a.placeholder='В четверг после ужина сыграю несколько нот.';a.oninput=()=>step=a.value;let go=btn('Принять к учёту',15);go.onclick=()=>step.trim()?show(15):a.focus();return}
+if(n===14){el('h2','Мой первый шаг');el('strong',labels[ci]||'Круг '+(ci+1));el('p','Что вы сделаете для этого желания и когда?');let a=el('textarea','');a.maxLength=280;a.value=step;a.placeholder='В четверг после ужина сыграю несколько нот.';a.oninput=()=>step=a.value;let go=btn('Принять к учёту',15);go.onclick=()=>step.trim()?show(15):a.focus();return}
 let k=n===15?6:n-8
 let titles=['Нарисуйте свои круги','Проведите линии','Скруглите пересечения','Подпишите круги','Выберите главное','Объедините цветом','Моя инвентаризация']
 let notes=['Возьмите лист и маркер. Для каждого желания нарисуйте круг там, где захочется. Круги могут быть разного размера и пересекаться. На экране потяните круг за середину.','Проведите через круги несколько плавных линий от края до края, меняя направление. Линии могут пересекаться и с кругами, и друг с другом. Здесь их пять. На вашем листе может быть сколько захочется.','Соедините стороны одного уголка плавной дугой, которая продолжает обе линии, и закрасьте зазор. Повторите со всех четырёх сторон. Пройдите так по всем пересечениям.','Впишите в каждый круг слово, по которому узнаете желание. Подойдёт и ваш личный знак. Можно оставить круг без подписи.','Какому желанию хочется уделить внимание первым? Обведите его круг толще. Затем выберите одну линию и пройдите по ней ещё раз от края до края.','Выберите две соседние ячейки с общей границей. Закрасьте их одним цветом, сохраняя линию видимой. Каждый цвет объединяет минимум две ячейки. Смело выходите за контур круга в соседнее поле.','']
@@ -155,7 +199,7 @@ section:has(.invite) h2{margin:12px auto;font-size:26px}
 section:has(.invite) .canvas{width:min(65%,255px);margin:auto;border-radius:26px}
 .wish{font:24px L;margin:10px auto 4px;color:#205957}
 .first{margin:0 auto 6px;font-size:15px}
-.keep{font-size:12px;color:#635b57;margin:6px auto 16px}
+.wishfile{display:block;text-decoration:none;padding:13px 4px;margin:8px auto;border-radius:15px;background:#205957;color:white;font-size:16px}.wishfile+.wishfile{background:#eed4d3;color:#452b33}.wishfile:not([href]){opacity:.5}.keep{font-size:12px;color:#635b57;margin:6px auto 16px}
 .invite{background:#dcefeb;margin:0;padding:18px;border-radius:24px}
 .invite h3{font:24px/1.2 L;margin:6px 0 10px;color:#164e4a}
 .invite p{font-size:15px;margin:6px auto 14px;line-height:1.45}
@@ -166,7 +210,7 @@ section:has(.invite) .canvas{width:min(65%,255px);margin:auto;border-radius:26px
 `)
 el('strong',labels[ci]||'Круг '+(ci+1),'wish')
 el('p','Мой первый шаг — '+step,'first')
-el('small','Сохраните рисунок снимком экрана ♡','keep')
+wishFiles(el)
 let panel=el('aside','','invite')
 panel.innerHTML='<small style="margin:0;font-size:13px">Бухгалтер вернулся с обеда 😂</small><h3>А сколько стоит ваше «когда-нибудь»?</h3><p>В «Калькуляторе мечты» вы узнаете, сколько откладывать каждый месяц. Добавьте фото мечты и сделайте заставку для телефона или карточку для печати.</p><a href="https://t.me/Ivetta_neuroline" target="_blank" rel="noopener noreferrer">Забрать калькулятор в Telegram ↗</a>'
 el('p','От мысли к воплощению','signature')
@@ -176,7 +220,7 @@ let next=btn(['Провести линии','Скруглить углы','До�
 if(k===4)next.disabled=ci<0||li<0
 }
 
-function show(n){cancelAnimationFrame(frame);
+function show(n){document.querySelectorAll('a.wishfile[href]').forEach(a=>URL.revokeObjectURL(a.href));cancelAnimationFrame(frame);
 view.innerHTML='<section><svg viewBox="0 0 400 44" aria-hidden="true"><path d="M0 26 Q56 -12 108 24 T218 20 T310 20 T400 13"/><path d="M0 14 Q66 52 149 18 T288 22 T400 23"/></svg></section>'
 let box=view.firstChild
 function el(tag,str,cls){let a=document.createElement(tag);a.textContent=str;a.className=cls||'';box.append(a);return a}
