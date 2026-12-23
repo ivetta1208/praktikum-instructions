@@ -34,7 +34,7 @@
   <script>
     (()=>{
 function installStats(){
- const q=new URLSearchParams(location.search);
+ const q=new URLSearchParams(location.search.replace(/&(?:amp;)+(?=utm_)/g,'&'));
  const routes={telegram:['pin','bio','bot','post'],youtube:['channel','w8bdflTburs','REmIHW5SnsQ'],instagram:['direct','comment'],threads:['bio','post']};
  let src=q.get('utm_source'),pos=q.get('utm_content');
  if(['bio','post','pin','bot'].includes(q.get('tg'))){src='telegram';pos=q.get('tg')}
