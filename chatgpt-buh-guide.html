@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4efe6">
+  <meta name="description" content="Практический справочник Иветты Газарян: 29 коротких инструкций по ChatGPT для бухгалтерской компании, обезличенные примеры и запросы с кнопкой копирования.">
+  <title>ChatGPT в работе бухгалтерской компании · Иветта Газарян</title>
+  <link rel="icon" type="image/webp" href="data:image/webp;base64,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">
+  <style>:root{--bg:#f4efe6;--paper:#fffdf8;--paper2:#f8f5ee;--green:#285440;--green2:#3b7455;--green-soft:#e6eee5;--ink:#26312b;--muted:#657168;--line:#dddccc;--gold:#ad8652;--shadow:0 18px 48px rgba(37,55,41,.09);--font:'Golos Text',system-ui,sans-serif;--display:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.6 var(--font)}button,input{font:inherit}button{cursor:pointer}a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #9e7442;outline-offset:3px}.skip{position:absolute;left:-9999px;top:10px;background:#fff;padding:8px;z-index:30}.skip:focus{left:10px}.shell{min-height:100vh;display:grid;grid-template-columns:300px minmax(0,1fr)}.sidebar{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;padding:26px 19px;background:#f9f6f0;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:14px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;padding:0 4px 17px;border-bottom:1px solid var(--line)}.brand img{width:53px;height:53px;object-fit:cover;border-radius:50%;box-shadow:0 2px 12px #2248322a}.brand strong{font:800 19px/1.1 var(--display);display:block;color:var(--green)}.brand small{display:block;font-size:11px;color:var(--muted);margin-top:4px}.side-label{text-transform:uppercase;letter-spacing:.14em;font-weight:800;font-size:11px;color:#8b8779;margin:15px 9px 0}.side-label-nav{margin-top:8px}.search-wrap{display:flex;align-items:center;gap:8px;background:white;border:1px solid var(--line);border-radius:12px;padding:3px 12px}.search-wrap span{font-size:26px;color:var(--green);line-height:1}.search-wrap input{width:100%;border:0;outline:0;padding:9px 0;background:none;font-size:13px;color:var(--ink)}.search-wrap input:focus-visible{outline:0}.search-wrap:focus-within{outline:2px solid var(--green2)}#nav{display:grid;gap:4px}.nav-item{display:flex;align-items:center;gap:9px;border-radius:10px;text-decoration:none;padding:10px 11px;font-size:13px;font-weight:700;color:#4b594e}.nav-item:hover,.nav-item.active{background:var(--green-soft);color:var(--green)}.nav-item span{font-size:11px;color:var(--gold);font-weight:800;letter-spacing:.08em}.side-foot{margin-top:auto;padding:17px 14px;background:#e8e0d2;border-radius:13px;font-size:12px;color:#625e53}.content-wrap{min-width:0}.topbar{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:20px;padding:0 clamp(20px,5vw,72px);background:rgba(255,253,248,.7)}.top-home{font:800 15px var(--display);text-decoration:none;color:var(--green)}.top-link{margin-left:auto;color:var(--green);text-decoration:none;font-size:13px;font-weight:700}.top-link:hover{text-decoration:underline}.menu-btn{display:none;border:0;background:none;color:var(--green);font-size:22px}.menu-btn span{font-size:13px;font-weight:700}.page{max-width:1200px;margin:auto;padding:50px clamp(20px,5vw,72px) 84px}.eyebrow{text-transform:uppercase;letter-spacing:.17em;font-size:12px;font-weight:800;color:var(--green2)}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:var(--display);line-height:1.18}h1{font-size:clamp(38px,5.4vw,72px);letter-spacing:-.055em;margin:13px 0 20px}h1 em{font-style:normal;color:var(--green2)}h2{font-size:clamp(25px,3vw,36px);letter-spacing:-.035em}h3{font-size:20px;letter-spacing:-.025em}.hero{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:20px;align-items:end;background:var(--paper);border:1px solid #e6e1d5;border-radius:28px;padding:clamp(27px,4.5vw,60px);box-shadow:var(--shadow);position:relative;overflow:hidden}.hero:before{content:'';position:absolute;width:380px;height:380px;background:radial-gradient(circle,#dcebd8 0,transparent 67%);right:-70px;top:-120px}.hero-copy,.hero-aside{position:relative}.hero p{max-width:63ch;color:#56635a;font-size:17px;line-height:1.7;margin-bottom:0}.hero-aside{border-radius:18px;background:#e6eee5;padding:23px;color:var(--green)}.hero-aside .large{display:block;font:800 45px/1 var(--display);letter-spacing:-.06em;margin-bottom:8px}.hero-aside .small{font-size:13px;font-weight:700}.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.badge{padding:7px 11px;background:#efe8da;border-radius:8px;color:#655d4f;font-size:12px;font-weight:700}.section-heading{margin:54px 0 19px;display:flex;align-items:end;justify-content:space-between;gap:16px}.section-heading p{color:var(--muted);margin:7px 0 0}.section-heading .count{font-size:12px;color:var(--muted)}.section-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.section-card{display:flex;flex-direction:column;gap:18px;background:var(--paper);border:1px solid #e7e2d7;border-radius:20px;padding:26px;text-decoration:none;min-height:215px;transition:transform .18s,box-shadow .18s}.section-card:hover,.article-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.section-top{display:flex;justify-content:space-between;align-items:start;color:var(--green2);font-size:12px;font-weight:800;letter-spacing:.1em}.section-card h3{margin:0;color:var(--green)}.section-card p{color:var(--muted);font-size:14px;margin:7px 0 0}.section-bottom{margin-top:auto;color:var(--gold);font-size:12px;font-weight:800}.banner{margin-top:30px;padding:21px 25px;border-radius:17px;background:#e5eadf;border-left:4px solid var(--green2);font-size:14px}.banner strong{color:var(--green)}.breadcrumb{font-size:13px;color:var(--muted);margin-bottom:26px}.breadcrumb a{color:var(--green);font-weight:700;text-underline-offset:3px}.section-hero{border-bottom:1px solid var(--line);padding-bottom:32px;margin-bottom:29px}.section-hero h1{font-size:clamp(37px,4.4vw,58px)}.section-hero p{color:var(--muted);max-width:58ch;font-size:17px}.article-list{display:grid;gap:12px}.article-card{background:var(--paper);border:1px solid #e7e2d7;border-radius:15px;padding:24px;text-decoration:none;display:grid;grid-template-columns:36px 1fr auto;gap:18px;align-items:center;transition:transform .18s,box-shadow .18s}.article-card .number{color:var(--gold);font-size:13px;font-weight:800}.article-card h3{font-size:18px;margin:0 0 5px;color:var(--green)}.article-card p{font-size:13px;color:var(--muted);margin:0}.article-card .arrow{color:var(--green2);font-size:25px}.reader{background:var(--paper);border:1px solid #e7e2d7;border-radius:24px;padding:clamp(24px,4vw,54px);box-shadow:var(--shadow)}.reader h1{font-size:clamp(35px,4.3vw,56px);margin:13px 0 13px}.lead{color:var(--muted);font-size:18px;max-width:62ch}.result{padding:19px 22px;background:#e8efe6;border-radius:14px;color:var(--green);margin:26px 0 31px}.result .eyebrow{font-size:10px}.result p{font-weight:700;margin:7px 0 0}.reader h2{font-size:23px;margin:35px 0 15px}.steps{counter-reset:step;list-style:none;padding:0;margin:0;display:grid;gap:12px}.steps li{counter-increment:step;display:grid;grid-template-columns:30px 1fr;gap:12px}.steps li:before{content:counter(step,decimal-leading-zero);font-size:12px;font-weight:800;color:var(--green2);padding-top:3px}.prompt{border:1px solid #c9d8c8;background:#f6faf5;border-radius:14px;overflow:hidden}.prompt-head{padding:12px 15px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#e6eee5}.prompt-head strong{font-size:12px;color:var(--green);letter-spacing:.09em;text-transform:uppercase}.copy{border:0;border-radius:8px;background:var(--green);color:white;padding:8px 13px;font-size:12px;font-weight:800}.copy:hover{background:#3d7358}.prompt pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:18px;margin:0;font:14px/1.65 var(--font);color:#29352c}.check-box{display:grid;grid-template-columns:26px 1fr;gap:10px;background:#f3efe5;border-radius:14px;padding:18px}.check-box strong{color:var(--green)}.check-box p{margin:4px 0 0}.note{margin-top:18px;font-size:13px;color:#6a6559}.article-nav{display:flex;gap:12px;justify-content:space-between;margin-top:29px}.article-nav a{display:block;color:var(--green);font-size:13px;font-weight:700;text-decoration:none;padding:11px 0}.article-nav a:hover{text-decoration:underline}.search-results h1{font-size:clamp(35px,4vw,56px)}.empty{background:var(--paper);border:1px solid var(--line);padding:28px;border-radius:16px}.footer{border-top:1px solid var(--line);padding:24px clamp(20px,5vw,72px);display:flex;gap:12px 28px;flex-wrap:wrap;color:#7f8072;font-size:11px}.footer span:last-child{margin-left:auto}
+@media(max-width:1050px){.shell{grid-template-columns:244px minmax(0,1fr)}.sidebar{padding:20px 13px}.hero{grid-template-columns:1fr}.hero-aside{display:flex;align-items:center;gap:15px}.hero-aside .large{margin:0}.section-grid{grid-template-columns:1fr}}
+@media(max-width:750px){.shell{display:block}.sidebar{position:fixed;z-index:20;inset:0 auto 0 0;width:min(310px,88vw);transform:translateX(-102%);box-shadow:20px 0 50px #0002;transition:transform .2s}.sidebar.open{transform:translateX(0)}.topbar{height:62px;padding:0 20px}.menu-btn{display:flex;align-items:center;gap:8px}.top-home{font-size:13px}.top-link{font-size:11px}.page{padding:28px 18px 55px}.hero{border-radius:20px}.section-heading{margin-top:40px}.reader{border-radius:19px}.article-card{grid-template-columns:28px 1fr auto;padding:17px;gap:10px}.footer span:last-child{margin-left:0}}
+@media(max-width:430px){.top-home{display:none}.hero-aside{display:block}.hero-aside .large{margin-bottom:8px}.section-card{min-height:170px}.article-card h3{font-size:16px}.article-card p{font-size:12px}.reader{padding:23px 18px}}
+@media print{.sidebar,.topbar,.footer,.article-nav,.copy{display:none!important}.shell{display:block}.page{padding:0}.reader{box-shadow:none;border:0}.prompt{break-inside:avoid}}
+</style>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Навигация по справочнику">
+      <a class="brand" href="#home" aria-label="На главную страницу справочника">
+        <img src="data:image/webp;base64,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" alt="Логотип ИИ Бизнес" width="53" height="53">
+        <span><strong>ИИ Бизнес</strong><small>Справочник Иветты Газарян</small></span>
+      </a>
+      <div class="side-label">Найти ответ</div>
+      <label class="search-wrap">
+        <span aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="Например: письмо клиенту" autocomplete="off" aria-label="Поиск по справочнику">
+      </label>
+      <div class="side-label side-label-nav">Разделы</div>
+      <nav id="nav"></nav>
+      <div class="side-foot">Сохраните ссылку на эту страницу: к инструкциям можно возвращаться по мере необходимости.</div>
+    </aside>
+
+    <div class="content-wrap">
+      <header class="topbar">
+        <button id="menu" class="menu-btn" aria-expanded="false" aria-controls="sidebar" aria-label="Открыть разделы">☰ <span>Разделы</span></button>
+        <a class="top-home" href="#home">Справочник по ChatGPT</a>
+        <a class="top-link" href="https://t.me/Ivetta_buhagent" target="_blank" rel="noopener noreferrer">Канал Иветты ↗</a>
+      </header>
+      <main id="main" tabindex="-1"></main>
+      <footer class="footer"><span>© Иветта Газарян · ИИ Бизнес</span><span>Редакция: 29 декабря 2026</span><span>Иллюстративные примеры без клиентских данных</span></footer>
+    </div>
+  </div>
+<script>const GUIDE_SECTIONS = [
+  {id:'start', number:'01', name:'Быстрый старт', description:'Открыть ChatGPT и выбрать посильную задачу.'},
+  {id:'task', number:'02', name:'Постановка задачи', description:'Получать рабочий черновик и доводить его в диалоге.'},
+  {id:'clients', number:'03', name:'Клиенты и тексты', description:'Писать понятно, точно и в своём тоне.'},
+  {id:'files', number:'04', name:'Документы и файлы', description:'Разбирать материалы без ручного перечитывания всего файла.'},
+  {id:'data', number:'05', name:'Таблицы и данные', description:'Искать закономерности, сохраняя контроль над цифрами.'},
+  {id:'owner', number:'06', name:'Задачи собственника', description:'Упорядочивать работу команды и повторяющиеся процессы.'},
+  {id:'research', number:'07', name:'Поиск и проверка', description:'Разделять источники, факты и предположения.'},
+  {id:'safety', number:'08', name:'Безопасная работа', description:'Снижать риск ошибок и раскрытия клиентских данных.'}
+];
+
+const GUIDE_ARTICLES = [
+  {
+    id:'first-chat', section:'start', title:'Первый диалог за 10 минут', outcome:'Получите черновик по одной реальной, но обезличенной задаче.',
+    steps:['Откройте chatgpt.com и начните новый чат.','Выберите небольшую задачу, результат которой сможете проверить сами: письмо, список вопросов или план разговора.','Опишите ситуацию без имён, реквизитов и документов клиента. Сразу скажите, какой ответ нужен.','Прочитайте черновик и попросите исправить то, что не подходит.'],
+    prompt:'Я руковожу бухгалтерской компанией. Клиент задержал документы за месяц. Подготовь спокойное письмо-напоминание: попроси прислать недостающее, предложи уточнить, когда это удобно, и не придумывай штрафы или сроки. До 6 предложений.',
+    check:'Письмо решает вашу задачу, не содержит придуманных условий и звучит так, как вы разговариваете с клиентами.',
+    note:'ChatGPT помогает подготовить черновик. Отправляете сообщение клиенту вы после проверки.'
+  },
+  {
+    id:'interface', section:'start', title:'Что есть в окне ChatGPT', outcome:'Найдёте новый чат, поле сообщения, историю и прикрепление файла.',
+    steps:['Начните новый чат и напишите короткий вопрос.','Посмотрите, где в вашей версии интерфейса находится история диалогов. Назовите полезный чат по теме задачи.','Проверьте кнопку прикрепления файла, но пока не загружайте клиентский документ.','Если кнопка или функция отсутствует, проверьте свой тариф, настройки и доступные лимиты.'],
+    prompt:'Я впервые работаю в ChatGPT. Объясни простыми словами, как лучше организовать отдельные чаты для писем клиентам, внутренних инструкций и анализа процессов. Дай 3 правила.',
+    check:'Вы можете вернуться к нужному диалогу и понимаете, что разные задачи удобно вести в разных чатах.',
+    note:'Интерфейс и лимиты меняются. Проверяйте условия в своём аккаунте, не рассчитывайте на неограниченную бесплатную работу.'
+  },
+  {
+    id:'choose-task', section:'start', title:'Как выбрать первую задачу', outcome:'Выберете задачу с быстрым и проверяемым результатом.',
+    steps:['Выпишите три повторяющиеся задачи, которые отнимают время.','Выберите ту, для которой у вас есть безопасный обезличенный пример.','Определите результат: письмо, таблица вопросов, список шагов или черновик инструкции.','Поставьте границу: где решение принимает человек.'],
+    prompt:'Помоги выбрать одну первую задачу для ChatGPT в бухгалтерской компании. Кандидаты: напоминание о документах, черновик инструкции новому сотруднику, разбор входящих вопросов клиентов. Сравни их по простоте проверки, риску ошибок и времени на подготовку. Не предлагай автоматизацию пока.',
+    check:'Задача одна, результат можно проверить, для пробы не нужны персональные данные.',
+    note:'Для первого опыта не берите самостоятельный расчёт налогов или решение спорного правового вопроса.'
+  },
+  {
+    id:'prompt-formula', section:'task', title:'Запрос из четырёх частей', outcome:'Сформулируете запрос, на который легче получить полезный ответ.',
+    steps:['Напишите контекст: кто вы и какая ситуация.','Укажите конкретное действие: что нужно сделать.','Назовите условия и запреты: что учитывать, чего не выдумывать.','Задайте формат: письмо, таблица или список с нужной длиной.'],
+    prompt:'Контекст: я руководитель бухгалтерской компании, готовлю ответ клиенту после обезличенного обращения. Задача: сделай черновик ответа. Условия: не обещай результат и не придумывай нормы или сроки; если информации мало, сначала задай до 3 вопросов. Формат: письмо до 8 предложений.',
+    check:'В запросе ясно, что сделать, для кого, с какими ограничениями и в каком виде показать результат.',
+    note:'Описание роли помогает дать контекст, но само по себе не заменяет факты и условия задачи.'
+  },
+  {
+    id:'clarify', section:'task', title:'Первый ответ — черновик', outcome:'Доведёте ответ через 2–3 уточнения, не начиная заново.',
+    steps:['Проверьте смысл, факты и тон первого ответа.','В том же диалоге назовите одну конкретную правку.','Попросите новую версию и сравните её с предыдущей.','Остановитесь, когда текст соответствует вашему назначению.'],
+    prompt:'Сократи до 5 предложений. Сделай тон теплее, но сохрани деловой стиль. Убери обещание срока: его мы не согласовали. Покажи только исправленный текст.',
+    check:'Исправление решило именно замеченную проблему и не внесло новых неподтверждённых фактов.',
+    note:'Не нужно каждый раз повторять весь исходный запрос, если вы продолжаете тот же диалог.'
+  },
+  {
+    id:'missing-input', section:'task', title:'Когда данных недостаточно', outcome:'Получите список недостающих вводных вместо догадки.',
+    steps:['Отметьте, какие исходные данные у вас есть.','Попросите ChatGPT сначала назвать пробелы, влияющие на ответ.','Ответьте только на те вопросы, на которые у вас есть проверенная информация.','Если пробел остаётся, попросите черновик с явной пометкой для уточнения.'],
+    prompt:'Прежде чем составлять ответ клиенту, проверь, достаточно ли данных. Задай максимум 3 уточняющих вопроса, которые действительно влияют на текст. Не заполняй пробелы догадками.',
+    check:'В готовом ответе неизвестное не выглядит установленным фактом.',
+    note:'Нехватка данных — нормальный результат проверки, а не ошибка пользователя.'
+  },
+  {
+    id:'client-email', section:'clients', title:'Письмо клиенту без канцелярита', outcome:'Подготовите понятное письмо по рабочей ситуации.',
+    steps:['Опишите цель письма и действие, которого ждёте от клиента.','Укажите подтверждённые факты и желаемый тон.','Попросите один основной вариант и короткую тему письма.','Перед отправкой проверьте адресата, сроки, вложения и формулировки обязательств.'],
+    prompt:'Подготовь письмо клиенту бухгалтерской компании. Ситуация: для завершения учёта не хватает части документов, точный перечень я добавлю сама. Нужно спокойно попросить прислать документы и предложить уточнить спорные позиции. Не выдумывай дату, санкции и условия договора. Дай тему и письмо до 7 предложений.',
+    check:'Из письма понятно, чего вы просите и зачем, а тон не обвиняет клиента.',
+    note:'Добавьте реальные реквизиты и сроки после генерации, если они нужны и подтверждены.'
+  },
+  {
+    id:'explain', section:'clients', title:'Объяснить сложное простыми словами', outcome:'Получите понятное объяснение для клиента или сотрудника.',
+    steps:['Возьмите проверенный исходный текст или собственные тезисы.','Назовите адресата и его уровень знаний.','Попросите сохранить смысл и отдельно отметить непонятные места.','Сверьте объяснение с исходным источником.'],
+    prompt:'Объясни этот подтверждённый мной рабочий порядок клиенту без бухгалтерских терминов. Сохрани важные условия, не добавляй новых. Сначала дай текст в 5 предложениях, затем список слов, которые ещё могут быть непонятны: [вставьте обезличенные тезисы].',
+    check:'Упрощение не изменило смысл и не создало обещаний, которых не было в исходнике.',
+    note:'Для налоговых и правовых вопросов сначала проверьте актуальный официальный источник.'
+  },
+  {
+    id:'meeting-summary', section:'clients', title:'После разговора с клиентом', outcome:'Превратите обезличенные заметки во внутренний список действий.',
+    steps:['Удалите имена, телефоны, суммы и другие идентификаторы из заметок.','Попросите отделить решения от вопросов и следующих шагов.','Проверьте, что ИИ не превратил предположение в согласованное решение.','Добавьте ответственных и сроки вручную после сверки.'],
+    prompt:'Структурируй обезличенные заметки после встречи. Раздели на: подтверждённые решения, вопросы клиенту, задачи нашей команды и риски. Не назначай сроки и ответственных, если их нет в заметках: [вставьте текст].',
+    check:'Каждый пункт можно найти в исходных заметках; спорное явно помечено вопросом.',
+    note:'Если запись встречи содержит личные данные, используйте согласованный в компании порядок обработки.'
+  },
+  {
+    id:'file-question', section:'files', title:'Задать вопрос к документу', outcome:'Найдёте нужный пункт в разрешённом к обработке файле.',
+    steps:['Проверьте, можно ли загружать документ в выбранный сервис; для тренировки возьмите учебный файл.','Прикрепите файл, если функция доступна в вашем аккаунте.','Спросите конкретный факт и попросите указать место в документе.','Откройте указанную страницу или раздел и проверьте самостоятельно.'],
+    prompt:'Используй только прикреплённый документ. Найди в нём порядок передачи документов и укажи страницу или раздел. Если такого порядка нет, так и напиши. Не добавляй общие правила от себя.',
+    check:'Ответ ссылается на реальный фрагмент, а не только уверенно звучит.',
+    note:'Возможность загрузки и лимиты зависят от тарифа и настроек аккаунта.'
+  },
+  {
+    id:'compare-files', section:'files', title:'Сравнить две версии', outcome:'Получите список изменений для ручной проверки.',
+    steps:['Подготовьте две обезличенные версии с понятными именами.','Попросите сравнить только важные для задачи разделы.','Потребуйте указать место каждого изменения в обоих файлах.','Сверьте изменения по оригиналам, особенно суммы и даты.'],
+    prompt:'Первый файл — старая версия, второй — новая. Сравни только разделы о сроках, оплате и порядке обмена документами. Сделай таблицу: пункт, было, стало, что нужно проверить человеку. Если файл читается плохо, предупреди.',
+    check:'В таблице нет вымышленных изменений и не пропущены важные условия.',
+    note:'Это способ ускорить просмотр, а не юридическое заключение.'
+  },
+  {
+    id:'instruction-from-file', section:'files', title:'Собрать инструкцию из материала', outcome:'Получите черновик инструкции для команды.',
+    steps:['Возьмите проверенный внутренний порядок без конфиденциальных данных.','Попросите выделить последовательность действий, вход и результат.','Проверьте каждый шаг на соответствие реальному процессу.','Отдельно добавьте исключения и владельца процесса.'],
+    prompt:'На основе только этого обезличенного описания процесса составь инструкцию для нового сотрудника. Структура: когда запускать, что подготовить, шаги, что проверить, когда обратиться к руководителю. Не придумывай действия в 1С, которых нет в источнике: [текст].',
+    check:'Сотрудник сможет выполнить обычный случай и поймёт, где нужна помощь.',
+    note:'Проверяйте инструкцию на тестовом кейсе до передачи команде.'
+  },
+  {
+    id:'table-question', section:'data', title:'Поставить вопрос к таблице', outcome:'Получите понятный план анализа без передачи лишних данных.',
+    steps:['Сделайте учебную копию таблицы или обезличьте строки.','Опишите смысл столбцов и конкретный вопрос.','Попросите сначала перечислить проверки качества данных.','Сверьте результаты с исходной таблицей.'],
+    prompt:'У меня таблица с обезличенными задачами команды: дата, тип задачи, исполнитель, статус, время выполнения. Предложи, как найти повторяющиеся задержки. Сначала перечисли ошибки данных, которые нужно проверить, затем предложи таблицу итогов. Не делай выводов без самих данных.',
+    check:'Вы понимаете, какие данные нужны и как проверить вывод.',
+    note:'Общие рекомендации можно получить без загрузки файла; для анализа фактических строк понадобятся сами данные и подходящий доступ.'
+  },
+  {
+    id:'check-numbers', section:'data', title:'Проверить цифры и формулы', outcome:'Отделите расчёт от предположения и найдёте сомнительные строки.',
+    steps:['Запишите правило расчёта отдельно от таблицы.','Попросите показать формулу и промежуточные действия.','Проверьте результат на нескольких строках вручную или в таблице.','При расхождении сохраните пример и исправьте правило до дальнейшего анализа.'],
+    prompt:'Вот учебные данные и правило расчёта: [вставьте]. Рассчитай результат по строкам. Покажи формулу, промежуточные значения и итог. Если правило допускает два толкования, сначала задай вопрос. Не округляй без указания.',
+    check:'Результат сходится с независимой проверкой, правило и округление ясны.',
+    note:'Для отчётности и клиентских расчётов обязательна проверка в вашей учётной системе и у ответственного специалиста.'
+  },
+  {
+    id:'patterns', section:'data', title:'Найти повторяющиеся проблемы', outcome:'Получите гипотезы о том, что тормозит работу.',
+    steps:['Соберите обезличенный список ситуаций за период.','Попросите сгруппировать похожие случаи и показать основание группировки.','Отделите частоту случаев от их последствий.','Выберите одну гипотезу для проверки на реальных процессах.'],
+    prompt:'Сгруппируй эти обезличенные заметки по причинам задержек. Для каждой группы покажи примеры исходных строк, количество случаев и что нужно уточнить. Не называй причиной то, что в данных не подтверждено: [заметки].',
+    check:'Каждая группа объяснима, а выводы отмечены как гипотезы, если доказательств мало.',
+    note:'Частая проблема не всегда самая дорогая: оцените также влияние на клиента и команду.'
+  },
+  {
+    id:'inventory', section:'owner', title:'Разобрать рутину команды', outcome:'Составите список кандидатов для упрощения.',
+    steps:['Выпишите повторяющиеся действия в одном процессе.','Для каждого отметьте частоту, время, ошибки и необходимость контроля человека.','Попросите предложить варианты: убрать, упростить, делегировать или проверить возможность ИИ.','Выберите один небольшой участок для пробы.'],
+    prompt:'Помоги разобрать процесс подготовки ответа на типовой вопрос клиента. Вот обезличенные шаги: [вставьте]. Сделай таблицу: шаг, зачем нужен, где возникает задержка, возможное упрощение, что обязательно проверяет человек. Не предлагай автоматическую отправку клиенту.',
+    check:'Выбрана одна проверяемая задача, а граница человеческого решения осталась явной.',
+    note:'Не всякую рутину нужно автоматизировать: иногда достаточно убрать лишний шаг.'
+  },
+  {
+    id:'delegation', section:'owner', title:'Поставить задачу сотруднику', outcome:'Подготовите понятное поручение без лишних уточнений.',
+    steps:['Назовите результат, который должен быть готов.','Добавьте исходные материалы, ограничения и срок, если он согласован.','Попросите ИИ найти неясности в поручении.','Отправьте поручение только после собственной проверки.'],
+    prompt:'Проверь моё поручение сотруднику на ясность. Не выполняй задачу. Покажи: ожидаемый результат, недостающие вводные, критерий готовности и вопросы, которые сотрудник наверняка задаст. Текст поручения: [вставьте обезличенный текст].',
+    check:'Сотруднику понятно, что сделать, на основании чего и как показать готовность.',
+    note:'Ответственность и право принимать решения указывайте явно.'
+  },
+  {
+    id:'weekly-focus', section:'owner', title:'Выбрать фокус на неделю', outcome:'Сузите длинный список дел до трёх приоритетов.',
+    steps:['Выпишите все задачи недели без клиентских деталей.','Укажите обязательные сроки и последствия просрочки.','Попросите разделить задачи на сделать, делегировать, отложить.','Выберите 1–3 результата и запишите первый шаг по каждому.'],
+    prompt:'Я руководитель бухгалтерской компании. Вот мои задачи на неделю: [список без личных данных]. Помоги выбрать три главных результата. Учитывай обязательные сроки, влияние на клиентов и нагрузку команды. Сначала покажи логику выбора, затем предложи первый шаг по каждому. Если данных мало, спроси.',
+    check:'Приоритеты выполнимы в доступное время; обязательные задачи не потеряны.',
+    note:'ИИ помогает структурировать выбор, но не знает всех ваших договорённостей и ресурсов.'
+  },
+  {
+    id:'fresh-info', section:'research', title:'Найти актуальную информацию', outcome:'Получите список источников для самостоятельной проверки.',
+    steps:['Сформулируйте точный вопрос и укажите дату, на которую нужен ответ.','Попросите поиск с ссылками на первоисточники, если он доступен в вашем ChatGPT.','Откройте источники и проверьте дату публикации и действия правила.','Отделите действующее положение от разъяснений и мнений.'],
+    prompt:'Найди актуальную на [дата] информацию по вопросу: [вопрос]. Используй первоисточники и дай ссылки на конкретные страницы. Отдельно укажи, что подтверждено, что требует дополнительной проверки и когда источник обновлялся. Не делай окончательный вывод без источника.',
+    check:'Каждое важное утверждение подтверждается открытой вами страницей источника.',
+    note:'Ссылка в ответе ИИ может быть неточной или устаревшей. Откройте её до использования результата.'
+  },
+  {
+    id:'source-check', section:'research', title:'Проверить уверенный ответ', outcome:'Сможете оспорить вывод и увидеть слабое место аргументации.',
+    steps:['Выделите утверждения, от которых зависит решение.','Попросите показать основание каждого утверждения.','Сверьте цитаты и цифры с оригиналом.','Если источник не найден, уберите утверждение из рабочего текста.'],
+    prompt:'Проверь свой предыдущий ответ. Для каждого существенного утверждения укажи источник или исходный фрагмент данных. Раздели ответ на подтверждённые факты, выводы и предположения. Если оснований нет, прямо напиши «не подтверждено».',
+    check:'Вы можете показать коллеге, на чём основан вывод, и назвать непроверенное.',
+    note:'Повторная просьба к тому же ИИ полезна, но не заменяет независимую проверку источника.'
+  },
+  {
+    id:'compare-options', section:'research', title:'Сравнить варианты решения', outcome:'Получите структуру выбора с неизвестными и рисками.',
+    steps:['Перечислите варианты и критерии сравнения.','Попросите указать плюсы, ограничения и какие факты нужны.','Проверьте фактические основания отдельно.','Примите решение с учётом контекста компании.'],
+    prompt:'Сравни два способа организовать первичный разбор типовых вопросов клиентов: [вариант А] и [вариант Б]. Критерии: время сотрудника, качество ответа, риск ошибки, простота запуска. Не выбирай победителя, пока не покажешь недостающие данные и условия, при которых каждый вариант подходит.',
+    check:'Сравнение учитывает реальные ограничения, а не только красивую общую рекомендацию.',
+    note:'Для финансово значимого решения используйте проверенные расчёты и согласование с ответственными.'
+  },
+  {
+    id:'anonymize', section:'safety', title:'Обезличить пример', outcome:'Подготовите учебный материал без сведений, по которым можно узнать клиента.',
+    steps:['Удалите ФИО, ИНН, контакты, адреса, реквизиты и номера документов.','Проверьте редкие детали: уникальная сумма или ситуация тоже может раскрыть клиента.','Замените точные данные учебными, сохранив логику задачи.','Перед отправкой перечитайте получившийся пример целиком.'],
+    prompt:'Помоги сделать учебный пример для объяснения задачи. Я опишу ситуацию своими словами без персональных данных. Скажи, какие ещё детали могли бы косвенно раскрыть клиента. Не проси прислать оригинальный документ: [описание].',
+    check:'Сторонний человек по примеру не определит компанию или физическое лицо.',
+    note:'Если сомневаетесь, используйте полностью вымышленную ситуацию.'
+  },
+  {
+    id:'final-check', section:'safety', title:'Проверить ответ перед использованием', outcome:'Проведёте короткую проверку смысла, фактов и ответственности.',
+    steps:['Сверьте все даты, суммы, имена и ссылки с источником.','Проверьте, нет ли нового условия, которого вы не задавали.','Отделите подготовку черновика от решения, которое должен принять специалист.','Прочитайте итог глазами адресата и только затем используйте.'],
+    prompt:'Проверь этот черновик перед использованием. Найди неподтверждённые факты, лишние обещания, двусмысленные фразы и места, где нужен контроль человека. Не исправляй молча: сначала покажи замечания списком. Текст: [черновик].',
+    check:'Вы понимаете происхождение каждого важного утверждения и согласны с формулировкой.',
+    note:'Проверка моделью помогает найти ошибки, но окончательная проверка остаётся за вами.'
+  },
+  {
+    id:'when-stop', section:'safety', title:'Когда остановиться и спросить человека', outcome:'Определите границу, за которой не стоит полагаться на черновик ИИ.',
+    steps:['Оцените последствия ошибки: деньги, сроки, права клиента, репутация.','Проверьте, есть ли надёжный актуальный источник и достаточно ли вводных.','Если есть спор, нестандартная ситуация или противоречие, передайте вопрос ответственному специалисту.','Зафиксируйте, что именно нужно уточнить, чтобы не начинать разбор с нуля.'],
+    prompt:'Посмотри на эту обезличенную ситуацию и помоги подготовить вопросы ответственному специалисту. Не давай окончательное налоговое или юридическое решение. Раздели: что уже известно, чего не хватает, какие документы и источники проверить: [ситуация].',
+    check:'Человек получает ясный список вопросов и оснований, а не ложную уверенность.',
+    note:'Особенно важно остановиться перед отправкой официального ответа, расчётом или действием в учётной системе.'
+  }
+];
+
+GUIDE_SECTIONS.push({id:'delegation',number:'09',name:'Управление сотрудниками и делегирование',description:'Проверяйте инструкции, готовьте регламенты и помогайте новичкам освоить работу.'});
+GUIDE_ARTICLES.push(...[
+  {
+    "id": "delegation-1",
+    "section": "delegation",
+    "title": "Проверить инструкцию глазами нового сотрудника",
+    "outcome": "Список вопросов, на которых остановится новичок, с указанием конкретных пунктов инструкции.",
+    "steps": [
+      "Возьмите один раздел инструкции вместе с приложениями.",
+      "Уберите имена, названия клиентов, номера счетов, пароли и другие закрытые сведения.",
+      "Скопируйте запрос и замените подсказки в квадратных скобках своими данными."
+    ],
+    "prompt": "Сегодня твой первый день в нашем бухгалтерском агентстве. Прочитай всю инструкцию, затем мысленно выполни задание по шагам. Где тебе придётся остановиться и спросить меня, как действовать дальше? Сначала поищи ответ в других пунктах и приложениях, которые я предоставила. Если документ упомянут, но его нет, отметь, что нужно в нём проверить. Ничего не додумывай. Составь таблицу из трёх столбцов «Цитата из инструкции», «Вопрос сотрудника», «Какой информации не хватает». Объедини повторы и посчитай разные вопросы. Если всё понятно, так и скажи.\n\nИнструкция без конфиденциальных данных и приложения к ней: [вставьте текст].",
+    "check": "Сверьте вопросы с инструкцией и связанными документами. Если ответ есть в другом регламенте, добавьте ссылку на нужный пункт. Остальные ответы впишите и предложите сотруднику повторить задачу.",
+    "note": "Пример. «Если вложение нечитаемо, направляем на проверку». Первый вопрос новичка может быть таким: «Кому именно мне передать файл на проверку?»"
+  },
+  {
+    "id": "delegation-2",
+    "section": "delegation",
+    "title": "Найти пропущенные этапы в рабочем процессе",
+    "outcome": "Схема передачи задачи между сотрудниками с пометками, где работа может остановиться.",
+    "steps": [
+      "Опишите, с чего начинается работа и какой результат ждёте.",
+      "Уберите имена, названия клиентов, номера счетов, пароли и другие закрытые сведения.",
+      "Скопируйте запрос и замените подсказки в квадратных скобках своими данными."
+    ],
+    "prompt": "Проследи путь задачи от начала до результата. Для каждого этапа укажи, кто получает задачу, что делает, кому передаёт результат и по какому признаку можно двигаться дальше. Проверь отдельно, что произойдёт при отклонении от обычного порядка. Найди места, где задача может остановиться, потеряться при передаче или считаться выполненной раньше времени. Для каждого такого места приведи фрагмент описания, возможное последствие и один вопрос руководителю. Отдели предположения от правил, которые прямо указаны в тексте.\n\nНужный результат: [укажите результат].\nОбезличенное описание процесса: [вставьте текст].",
+    "check": "Пройдите процесс дважды. Сначала возьмите случай, когда всё пришло вовремя, затем случай с недостающей выпиской. В обоих случаях должно быть понятно, у кого сейчас задача и какой следующий шаг.",
+    "note": "Пример. Нужно подтвердить сверку всех шести счетов. По пяти есть выписки, по шестому ещё ждём ответ. Кто отслеживает недостающую выписку и как об этом узнает коллега, который закрывает задачу?"
+  },
+  {
+    "id": "delegation-3",
+    "section": "delegation",
+    "title": "Составить регламент из голосового сообщения руководителя",
+    "outcome": "Черновик регламента и список деталей, которые ещё нужно уточнить у руководителя.",
+    "steps": [
+      "Расшифруйте голосовое сообщение, сохранив оговорки и исключения.",
+      "Уберите имена, названия клиентов, номера счетов, пароли и другие закрытые сведения.",
+      "Скопируйте запрос и замените подсказки в квадратных скобках своими данными."
+    ],
+    "prompt": "Я дам расшифровку голосового сообщения. Выдели из неё задачу, исполнителя, срок, исходные материалы, порядок действий, исключения и способ проверить результат. Если я противоречу себе или пропустила важную деталь, процитируй спорное место и задай один уточняющий вопрос. Дождись ответа, затем переходи к следующему вопросу. Когда уточнишь детали, собери короткий регламент с нумерованными шагами. Отдельно укажи, в каких случаях сотруднику нужно обратиться за помощью и к кому. Не придумывай сроки, обязанности и порядок согласования. Нерешённые вопросы вынеси в конец.\n\nОбезличенная расшифровка: [вставьте текст].",
+    "check": "Сравните порядок действий с записью. Проверьте, сохранились ли оговорки «только если», «кроме» и «сначала». До передачи сотруднику согласуйте все спорные пункты.",
+    "note": "Пример. «Утром открой реестр актов. По тем, которые ещё не вернулись, напомни клиентам. Только сначала проверь почту, а то они уже могли прислать». ИИ должен поставить проверку почты перед напоминанием."
+  },
+  {
+    "id": "delegation-4",
+    "section": "delegation",
+    "title": "Превратить инструкцию в чек-лист для сотрудника",
+    "outcome": "Чек-лист с условиями выполнения и подтверждением каждого шага.",
+    "steps": [
+      "Выберите инструкцию с чётким результатом и условиями завершения.",
+      "Уберите имена, названия клиентов, номера счетов, пароли и другие закрытые сведения.",
+      "Скопируйте запрос и замените подсказки в квадратных скобках своими данными."
+    ],
+    "prompt": "Сделай из инструкции короткий чек-лист, который бухгалтер сможет открыть во время работы. Сохрани порядок и условия исходных шагов. Каждый пункт начни с глагола и укажи, по какому признаку сотрудник поймёт, что шаг выполнен. Для каждого пункта укажи номер или короткую цитату из инструкции. Условные действия пометь словами «только если». В конце отдельно укажи, когда задачу можно закрыть. Если критерия нет в инструкции, вынеси этот вопрос руководителю. Не добавляй собственных правил.\n\nОбезличенная инструкция: [вставьте текст].",
+    "check": "Проверьте чек-лист на учебном примере с шестью файлами, где один счёт показан дважды, а один пропущен. Сотрудник должен заметить пропуск до закрытия задачи.",
+    "note": "Пример. Вместо «Проверить скриншоты» получится «Сопоставьте счета на скриншотах со списком в реестре. Для каждого счёта есть читаемое подтверждение за нужный месяц»."
+  },
+  {
+    "id": "delegation-5",
+    "section": "delegation",
+    "title": "Проверить, как сотрудник применяет регламент",
+    "outcome": "Пять учебных ситуаций с разбором ответов и списком тем для повторения.",
+    "steps": [
+      "Возьмите утверждённую версию регламента и начните новый чат.",
+      "Уберите имена, названия клиентов, номера счетов, пароли и другие закрытые сведения.",
+      "Скопируйте запрос и замените подсказки в квадратных скобках своими данными."
+    ],
+    "prompt": "Проведи со мной тренировку по регламенту. Подготовь пять коротких рабочих ситуаций на основе его правил. Начни с обычной задачи, затем проверь исключения и порядок действий при нехватке данных. Задавай по одному вопросу «Что вы сделаете дальше и почему?». Не показывай ответ до моей попытки. После каждого ответа укажи, что я сделала верно, что пропустила и какой пункт стоит перечитать. Принимай правильные ответы своими словами. Если регламент не даёт решения, отметь пробел и не засчитывай его как мою ошибку. В конце перечисли, что мне стоит повторить и какие вопросы нужно обсудить с руководителем.\n\nОбезличенный регламент: [вставьте текст].",
+    "check": "Сначала пройдите тренировку сами. В примере нулевой остаток не доказывает отсутствие оборотов. Убедитесь, что ИИ опирается на конкретные пункты. Решение о допуске к самостоятельной работе принимает руководитель.",
+    "note": "Пример. «На конец месяца остаток на счёте равен нулю. Можно ли отметить счёт как “без движений”? Чем подтвердите своё решение?»"
+  }
+]);
+
+const main = document.getElementById('main');
+const sidebar = document.getElementById('sidebar');
+const search = document.getElementById('search');
+const menu = document.getElementById('menu');
+const byId = new Map(GUIDE_ARTICLES.map(article => [article.id, article]));
+const sectionById = new Map(GUIDE_SECTIONS.map(section => [section.id, section]));
+
+function escapeHtml(value){return String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));}
+function articleHref(id){return '#article/'+encodeURIComponent(id);}
+function sectionHref(id){return '#section/'+encodeURIComponent(id);}
+function closeMenu(){sidebar.classList.remove('open');menu.setAttribute('aria-expanded','false');}
+function form(n,one,few,many){const last=n%10,teen=n%100;return last===1&&teen!==11?one:last>=2&&last<=4&&(teen<12||teen>14)?few:many;}
+function materialWord(n){return form(n,'материал','материала','материалов');}
+function instructionWord(n){return form(n,'инструкция','инструкции','инструкций');}
+function renderNav(active){
+  document.getElementById('nav').innerHTML = GUIDE_SECTIONS.map(section => `<a class="nav-item ${active===section.id?'active':''}" href="${sectionHref(section.id)}"><span>${section.number}</span>${escapeHtml(section.name)}</a>`).join('');
+}
+function articleCard(article,index){return `<a class="article-card" href="${articleHref(article.id)}"><span class="number">${String(index+1).padStart(2,'0')}</span><span><h3>${escapeHtml(article.title)}</h3><p>${escapeHtml(article.outcome)}</p></span><span class="arrow" aria-hidden="true">↗</span></a>`;}
+function renderHome(){
+  renderNav('');
+  main.innerHTML=`<div class="page"><section class="hero"><div class="hero-copy"><div class="eyebrow">Иветта Газарян · ИИ Бизнес</div><h1>ChatGPT <em>в работе бухгалтерской компании</em></h1><p>Короткий справочник для собственника и команды. Откройте нужный вопрос, попробуйте на обезличенном примере, скопируйте запрос и проверьте результат перед использованием.</p><div class="badges"><span class="badge">9 разделов</span><span class="badge">29 инструкций</span><span class="badge">Без видео и домашних заданий</span></div></div><div class="hero-aside"><span class="large">01</span><span class="small">Начните с небольшой задачи, результат которой сможете проверить сами.</span></div></section><div class="section-heading"><div><div class="eyebrow">Навигация</div><h2>Выберите рабочую ситуацию</h2><p>Не обязательно читать всё подряд. Возвращайтесь, когда появляется конкретная задача.</p></div><span class="count">${GUIDE_ARTICLES.length} ${materialWord(GUIDE_ARTICLES.length)}</span></div><div class="section-grid">${GUIDE_SECTIONS.map(section=>{const count=GUIDE_ARTICLES.filter(a=>a.section===section.id).length;return `<a class="section-card" href="${sectionHref(section.id)}"><div class="section-top"><span>РАЗДЕЛ ${section.number}</span><span>↗</span></div><div><h3>${escapeHtml(section.name)}</h3><p>${escapeHtml(section.description)}</p></div><div class="section-bottom">${count} ${instructionWord(count)}</div></a>`;}).join('')}</div><div class="banner"><strong>Сначала безопасность.</strong> Все примеры здесь учебные. Не отправляйте в чат персональные данные, реквизиты и документы клиентов без согласованного в вашей компании порядка работы.</div></div>`;
+}
+function renderSection(section){
+  renderNav(section.id);
+  const articles=GUIDE_ARTICLES.filter(article=>article.section===section.id);
+  main.innerHTML=`<div class="page"><div class="breadcrumb"><a href="#home">Все разделы</a> / Раздел ${section.number}</div><section class="section-hero"><div class="eyebrow">Раздел ${section.number} · ${articles.length} ${materialWord(articles.length)}</div><h1>${escapeHtml(section.name)}</h1><p>${escapeHtml(section.description)}</p></section><div class="article-list">${articles.map(articleCard).join('')}</div></div>`;
+}
+function renderArticle(article){
+  const section=sectionById.get(article.section);
+  const inSection=GUIDE_ARTICLES.filter(a=>a.section===article.section);
+  const index=inSection.findIndex(a=>a.id===article.id);
+  renderNav(section.id);
+  main.innerHTML=`<div class="page"><div class="breadcrumb"><a href="#home">Все разделы</a> / <a href="${sectionHref(section.id)}">${escapeHtml(section.name)}</a> / ${index+1} из ${inSection.length}</div><article class="reader"><div class="eyebrow">${section.number} · ${escapeHtml(section.name)}</div><h1>${escapeHtml(article.title)}</h1><p class="lead">${escapeHtml(article.outcome)}</p><div class="result"><div class="eyebrow">Что получится</div><p>${escapeHtml(article.outcome)}</p></div><h2>Действия по шагам</h2><ol class="steps">${article.steps.map(step=>`<li>${escapeHtml(step)}</li>`).join('')}</ol><h2>Запрос для ChatGPT</h2><div class="prompt"><div class="prompt-head"><strong>Учебный пример · замените вводные своими</strong><button class="copy" data-copy="prompt">Скопировать запрос</button></div><pre id="prompt-text">${escapeHtml(article.prompt)}</pre></div><h2>Как проверить результат</h2><div class="check-box"><span aria-hidden="true">✓</span><div><strong>Критерий готовности</strong><p>${escapeHtml(article.check)}</p></div></div><p class="note">${escapeHtml(article.note)}</p></article><nav class="article-nav" aria-label="Другие материалы раздела">${index>0?`<a href="${articleHref(inSection[index-1].id)}">← ${escapeHtml(inSection[index-1].title)}</a>`:'<span></span>'}${index<inSection.length-1?`<a href="${articleHref(inSection[index+1].id)}">${escapeHtml(inSection[index+1].title)} →</a>`:`<a href="${sectionHref(section.id)}">Все материалы раздела →</a>`}</nav></div>`;
+}
+function renderSearch(query){
+  renderNav('');
+  const q=query.trim().toLocaleLowerCase('ru');
+  const matches=GUIDE_ARTICLES.filter(a=>[a.title,a.outcome,a.prompt,a.check,sectionById.get(a.section).name].join(' ').toLocaleLowerCase('ru').includes(q));
+  main.innerHTML=`<div class="page search-results"><div class="breadcrumb"><a href="#home">Все разделы</a> / Поиск</div><div class="eyebrow">Поиск по справочнику</div><h1>«${escapeHtml(query)}»</h1><p class="lead">Найдено: ${matches.length}</p>${matches.length?`<div class="article-list">${matches.map(articleCard).join('')}</div>`:`<div class="empty">Пока ничего не нашлось. Попробуйте другое слово: «письмо», «файл», «таблица», «проверка».</div>`}</div>`;
+}
+function route(){
+  const hash=decodeURIComponent(location.hash.slice(1));
+  if(hash.startsWith('article/')){const article=byId.get(hash.slice(8)); if(article)renderArticle(article);else renderHome();}
+  else if(hash.startsWith('section/')){const section=sectionById.get(hash.slice(8)); if(section)renderSection(section);else renderHome();}
+  else if(hash.startsWith('search/')){const query=hash.slice(7);search.value=query;renderSearch(query);}
+  else{search.value='';renderHome();}
+  closeMenu();window.scrollTo(0,0);
+}
+menu.addEventListener('click',()=>{const open=sidebar.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
+main.addEventListener('click',async e=>{
+  const button=e.target.closest('[data-copy="prompt"]');if(!button)return;
+  const value=document.getElementById('prompt-text')?.textContent||'';
+  try{await navigator.clipboard.writeText(value);button.textContent='Скопировано ✓';setTimeout(()=>{button.textContent='Скопировать запрос';},2200);}catch{button.textContent='Выделите текст ниже';}
+});
+let searchTimer;
+search.addEventListener('input',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(()=>{const value=search.value.trim();location.hash=value?'search/'+encodeURIComponent(value):'home';if(location.hash==='#home')route();},150);});
+window.addEventListener('hashchange',route);
+route();
+</script></body>
+</html>
